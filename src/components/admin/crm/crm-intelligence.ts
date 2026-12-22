@@ -461,6 +461,11 @@ export interface AutomationRecipeDef {
   sampleMessage: string;
 }
 
+function getBuiltinAutomationSample(key: string): string {
+  const vault = BUILTIN_CRM_COPY_VAULT as GdrCrmCopyVault | null;
+  return vault?.automationSamples?.[key] || LOCKED_AUTOMATION_SAMPLE;
+}
+
 export const AUTOMATION_RECIPES: AutomationRecipeDef[] = [
   {
     id: 'welcome_3d',
@@ -473,8 +478,7 @@ export const AUTOMATION_RECIPES: AutomationRecipeDef[] = [
     triggerDesc: '가입 후 아직 구매가 없는 신규 회원 (0회 구매)',
     recommendedChannel: 'kakao',
     couponCode: 'WELCOME3000',
-    sampleMessage:
-      BUILTIN_CRM_COPY_VAULT?.automationSamples?.welcome_3d || LOCKED_AUTOMATION_SAMPLE,
+    sampleMessage: getBuiltinAutomationSample('welcome_3d'),
   },
   {
     id: 'replenish_due',
@@ -487,8 +491,7 @@ export const AUTOMATION_RECIPES: AutomationRecipeDef[] = [
     triggerDesc: '지난 구매 이후 평균 소비 주기가 도래한 단골 고객',
     recommendedChannel: 'kakao',
     couponCode: 'SECRET3000',
-    sampleMessage:
-      BUILTIN_CRM_COPY_VAULT?.automationSamples?.replenish_due || LOCKED_AUTOMATION_SAMPLE,
+    sampleMessage: getBuiltinAutomationSample('replenish_due'),
   },
   {
     id: 'birthday_month',
@@ -501,8 +504,7 @@ export const AUTOMATION_RECIPES: AutomationRecipeDef[] = [
     triggerDesc: '이번 달 생일을 맞이하신 마케팅 수신 동의 단골',
     recommendedChannel: 'kakao',
     couponCode: 'BIRTHDAY5000',
-    sampleMessage:
-      BUILTIN_CRM_COPY_VAULT?.automationSamples?.birthday_month || LOCKED_AUTOMATION_SAMPLE,
+    sampleMessage: getBuiltinAutomationSample('birthday_month'),
   },
   {
     id: 'winback_60d',
@@ -515,8 +517,7 @@ export const AUTOMATION_RECIPES: AutomationRecipeDef[] = [
     triggerDesc: '마지막 구매 후 60일 이상 방문이 뜸해진 단골 고객',
     recommendedChannel: 'sms',
     couponCode: 'WINBACK5000',
-    sampleMessage:
-      BUILTIN_CRM_COPY_VAULT?.automationSamples?.winback_60d || LOCKED_AUTOMATION_SAMPLE,
+    sampleMessage: getBuiltinAutomationSample('winback_60d'),
   },
   {
     id: 'review_request_3d',
@@ -529,8 +530,7 @@ export const AUTOMATION_RECIPES: AutomationRecipeDef[] = [
     triggerDesc: '최근 3주(21일) 내 구매 완료한 단골에게 포토후기 유도',
     recommendedChannel: 'kakao',
     couponCode: 'REVIEW2000P',
-    sampleMessage:
-      BUILTIN_CRM_COPY_VAULT?.automationSamples?.review_request_3d || LOCKED_AUTOMATION_SAMPLE,
+    sampleMessage: getBuiltinAutomationSample('review_request_3d'),
   },
   {
     id: 'point_expiry_fomo',
@@ -543,8 +543,7 @@ export const AUTOMATION_RECIPES: AutomationRecipeDef[] = [
     triggerDesc: '적립금 2,000P 이상 또는 스탬프 7개 이상 보유한 단골',
     recommendedChannel: 'sms',
     couponCode: 'POINTBONUS',
-    sampleMessage:
-      BUILTIN_CRM_COPY_VAULT?.automationSamples?.point_expiry_fomo || LOCKED_AUTOMATION_SAMPLE,
+    sampleMessage: getBuiltinAutomationSample('point_expiry_fomo'),
   },
 ];
 
