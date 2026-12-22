@@ -759,7 +759,7 @@ export default function StorefrontStudio({
                         config.brand.name
                       )}
                     </a>
-                    {config.brand.category && (
+                    {!config.brand.logoUrl && config.brand.category && (
                       <span
                         id="field-brand-category"
                         className="shrink-0 whitespace-nowrap rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-medium text-slate-600"
@@ -768,7 +768,7 @@ export default function StorefrontStudio({
                       </span>
                     )}
                   </div>
-                  {config.brand.slogan && (
+                  {!config.brand.logoUrl && config.brand.slogan && (
                     <span
                       id="field-brand-slogan"
                       className="mt-0.5 max-w-[260px] truncate text-[11px] text-slate-500 sm:max-w-sm"
