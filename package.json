@@ -1,0 +1,36 @@
+{
+  "name": "my-gadoory-turnkey-store",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3005",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.6.1",
+    "@supabase/supabase-js": "^2.49.1",
+    "@tosspayments/tosspayments-sdk": "^2.4.0",
+    "lucide-react": "^0.475.0",
+    "next": "^15.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "solapi": "^5.5.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.2"
+  },
+  "gadooryLicense": {
+    "serial": "GDR-WM-A11-B571BDC016CB",
+    "storeCode": "A11",
+    "issuedAt": "2026-12-22T06:02:15.791Z",
+    "notice": "Single-store operational license for the registered 사용자. Redistribution or reverse-engineering prohibited."
+  }
+}

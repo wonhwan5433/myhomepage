@@ -1,0 +1,91 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  color: #111827;
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer base {
+
+  input,
+  textarea,
+  select {
+    @apply text-slate-900 placeholder-slate-400;
+  }
+}
+
+.font-serif-kr {
+  font-family: "Noto Serif KR", Georgia, serif;
+}
+
+/* 깔끔한 스크롤바 */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+@keyframes studioSpotlightPulse {
+
+  0%,
+  100% {
+    box-shadow: 0 0 0 6px rgba(245, 158, 11, 0.24), 0 8px 24px -4px rgba(245, 158, 11, 0.25);
+  }
+
+  50% {
+    box-shadow: 0 0 0 11px rgba(245, 158, 11, 0.38), 0 10px 28px -4px rgba(245, 158, 11, 0.38);
+  }
+}
+
+@keyframes studioSpotlightPulse {
+
+  0%,
+  100% {
+    box-shadow: 0 0 0 6px rgba(245, 158, 11, 0.24), 0 8px 24px -4px rgba(245, 158, 11, 0.25);
+  }
+
+  50% {
+    box-shadow: 0 0 0 11px rgba(245, 158, 11, 0.38), 0 10px 28px -4px rgba(245, 158, 11, 0.38);
+  }
+}
+
+/* 셋업 편집 중인 쇼핑몰 영역 실시간 스포트라이트 하이라이트 */
+[data-studio-spotlight="true"] {
+  outline: 3px solid #f59e0b !important;
+  outline-offset: 5px;
+  border-radius: 0.75rem;
+  animation: studioSpotlightPulse 1.2s ease-in-out infinite;
+  transition: outline-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* 셋업 편집 중인 쇼핑몰 영역 실시간 스포트라이트 하이라이트 */
+[data-studio-spotlight="true"] {
+  outline: 3px solid #f59e0b !important;
+  outline-offset: 5px;
+  border-radius: 0.75rem;
+  animation: studioSpotlightPulse 1.2s ease-in-out infinite;
+  transition: outline-color 0.2s ease, box-shadow 0.2s ease;
+}

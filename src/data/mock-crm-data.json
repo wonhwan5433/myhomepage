@@ -1,0 +1,522 @@
+{
+  "customers": [
+    {
+      "id": "cust-1",
+      "name": "김지현",
+      "phone": "010-2345-6789",
+      "email": "jihyun.kim@example.com",
+      "gender": "female",
+      "birth_date": "1993-04-15",
+      "marketing_consent": true,
+      "purchase_count": 6,
+      "total_spent": 148200,
+      "last_order_at": "2026-11-08T11:20:00+09:00",
+      "memo": "산미 없는 고소한 원두 선호 (핸드드립 분쇄)",
+      "created_at": "2026-04-12T10:00:00+09:00",
+      "tags": [
+        "#고소한원두",
+        "#핸드드립",
+        "#VIP케어"
+      ],
+      "points": 4500,
+      "stamps": 9,
+      "avg_cycle_days": 25,
+      "last_contacted_at": "2026-11-12T13:25:45.768Z",
+      "coupons": [
+        "SECRET3000"
+      ]
+    },
+    {
+      "id": "cust-2",
+      "name": "이준호",
+      "phone": "010-8765-4321",
+      "email": "junho.lee@example.com",
+      "gender": "male",
+      "birth_date": "1988-09-22",
+      "marketing_consent": true,
+      "purchase_count": 4,
+      "total_spent": 112000,
+      "last_order_at": "2026-11-02T15:40:00+09:00",
+      "memo": "콜드브루 원액 정기 구매 단골",
+      "created_at": "2026-05-18T14:30:00+09:00",
+      "tags": [
+        "#콜드브루",
+        "#정기재구매"
+      ],
+      "points": 2800,
+      "stamps": 6,
+      "avg_cycle_days": 14,
+      "last_contacted_at": null,
+      "coupons": [
+        "FREESHIP"
+      ]
+    },
+    {
+      "id": "cust-3",
+      "name": "박서연",
+      "phone": "010-3456-7890",
+      "email": "seoyeon.park@example.com",
+      "gender": "female",
+      "birth_date": "1984-11-03",
+      "marketing_consent": true,
+      "purchase_count": 3,
+      "total_spent": 74500,
+      "last_order_at": "2026-08-15T09:10:00+09:00",
+      "memo": "이탈 위기 단골 (마지막 구매 80일 경과!)",
+      "created_at": "2026-03-04T12:00:00+09:00",
+      "tags": [
+        "#이탈주의",
+        "#선물세트"
+      ],
+      "points": 1500,
+      "stamps": 4,
+      "avg_cycle_days": 30,
+      "last_contacted_at": null,
+      "coupons": [
+        "WINBACK5000",
+        "BIRTHDAY5000"
+      ]
+    },
+    {
+      "id": "cust-4",
+      "name": "최동훈",
+      "phone": "010-9988-7766",
+      "email": "donghoon.choi@example.com",
+      "gender": "male",
+      "birth_date": "1979-06-18",
+      "marketing_consent": true,
+      "purchase_count": 2,
+      "total_spent": 43800,
+      "last_order_at": "2026-08-25T18:05:00+09:00",
+      "memo": "드립백 선물세트 구매 이력",
+      "created_at": "2026-06-20T16:15:00+09:00",
+      "tags": [
+        "#선물세트",
+        "#드립백"
+      ],
+      "points": 1000,
+      "stamps": 3,
+      "avg_cycle_days": 35,
+      "last_contacted_at": null,
+      "coupons": []
+    },
+    {
+      "id": "cust-5",
+      "name": "정유진",
+      "phone": "010-5432-1098",
+      "email": "yujin.jung@example.com",
+      "gender": "female",
+      "birth_date": "2001-02-14",
+      "marketing_consent": true,
+      "purchase_count": 0,
+      "total_spent": 0,
+      "last_order_at": null,
+      "memo": "회원가입 후 아직 첫 구매 전 (웰컴 쿠폰 타깃)",
+      "created_at": "2026-11-10T20:12:00+09:00",
+      "tags": [
+        "#신규회원",
+        "#웰컴타깃"
+      ],
+      "points": 1000,
+      "stamps": 1,
+      "avg_cycle_days": null,
+      "last_contacted_at": null,
+      "coupons": [
+        "WELCOME3000"
+      ]
+    },
+    {
+      "id": "cust-6",
+      "name": "강민수",
+      "phone": "010-6677-8899",
+      "email": "minsu.kang@example.com",
+      "gender": "male",
+      "birth_date": "1972-11-24",
+      "marketing_consent": true,
+      "purchase_count": 5,
+      "total_spent": 135000,
+      "last_order_at": "2026-11-11T13:45:00+09:00",
+      "memo": "사무실 탕비실용 대량 구매 VIP",
+      "created_at": "2026-02-10T09:00:00+09:00",
+      "tags": [
+        "#대량구매",
+        "#고소한원두",
+        "#VIP케어"
+      ],
+      "points": 5200,
+      "stamps": 9,
+      "avg_cycle_days": 20,
+      "last_contacted_at": "2026-11-12T13:25:45.768Z",
+      "coupons": [
+        "FREESHIP",
+        "BIRTHDAY5000"
+      ]
+    },
+    {
+      "id": "cust-7",
+      "name": "한소희",
+      "phone": "010-1122-3344",
+      "email": "sohee.han@example.com",
+      "gender": "female",
+      "birth_date": "1995-08-25",
+      "marketing_consent": true,
+      "purchase_count": 1,
+      "total_spent": 19800,
+      "last_order_at": "2026-08-02T11:30:00+09:00",
+      "memo": "여름 첫 구매 후 미방문",
+      "created_at": "2026-08-02T11:25:00+09:00",
+      "tags": [
+        "#이탈주의",
+        "#첫구매단독"
+      ],
+      "points": 500,
+      "stamps": 2,
+      "avg_cycle_days": 30,
+      "last_contacted_at": null,
+      "coupons": []
+    },
+    {
+      "id": "cust-8",
+      "name": "윤태영",
+      "phone": "010-4455-6677",
+      "email": "taeyoung.yoon@example.com",
+      "gender": "male",
+      "birth_date": "1999-12-05",
+      "marketing_consent": false,
+      "purchase_count": 1,
+      "total_spent": 18500,
+      "last_order_at": "2026-10-29T17:00:00+09:00",
+      "memo": "마케팅 문자 수신 미동의",
+      "created_at": "2026-10-29T16:55:00+09:00",
+      "tags": [
+        "#수신미동의",
+        "#드립백"
+      ],
+      "points": 500,
+      "stamps": 2,
+      "avg_cycle_days": 20,
+      "last_contacted_at": null,
+      "coupons": []
+    },
+    {
+      "id": "cust-9",
+      "name": "송하늘",
+      "phone": "010-7788-9900",
+      "email": "haneul.song@example.com",
+      "gender": "female",
+      "birth_date": "1991-05-19",
+      "marketing_consent": true,
+      "purchase_count": 0,
+      "total_spent": 0,
+      "last_order_at": null,
+      "memo": "어제 가입한 신규 관심 고객",
+      "created_at": "2026-11-11T21:30:00+09:00",
+      "tags": [
+        "#신규회원",
+        "#웰컴타깃"
+      ],
+      "points": 1000,
+      "stamps": 0,
+      "avg_cycle_days": null,
+      "last_contacted_at": null,
+      "coupons": [
+        "WELCOME3000"
+      ]
+    },
+    {
+      "id": "cust-10",
+      "name": "오성진",
+      "phone": "010-3131-8282",
+      "email": "sungjin.oh@example.com",
+      "gender": "male",
+      "birth_date": "1968-03-11",
+      "marketing_consent": true,
+      "purchase_count": 8,
+      "total_spent": 214000,
+      "last_order_at": "2026-11-09T10:15:00+09:00",
+      "memo": "명절·연말 지인 선물세트 단골 구매",
+      "created_at": "2026-01-15T11:20:00+09:00",
+      "tags": [
+        "#선물세트",
+        "#대량구매",
+        "#VIP케어"
+      ],
+      "points": 7800,
+      "stamps": 8,
+      "avg_cycle_days": 28,
+      "last_contacted_at": "2026-11-12T13:25:45.768Z",
+      "coupons": [
+        "SECRET3000"
+      ]
+    },
+    {
+      "id": "cust-11",
+      "name": "배수빈",
+      "phone": "010-5959-1414",
+      "email": "subin.bae@example.com",
+      "gender": "female",
+      "birth_date": "1982-10-08",
+      "marketing_consent": true,
+      "purchase_count": 2,
+      "total_spent": 56000,
+      "last_order_at": "2026-10-24T19:30:00+09:00",
+      "memo": "디카페인 원두 재구매 고객",
+      "created_at": "2026-07-09T13:10:00+09:00",
+      "tags": [
+        "#디카페인",
+        "#정기재구매"
+      ],
+      "points": 1600,
+      "stamps": 5,
+      "avg_cycle_days": 22,
+      "last_contacted_at": null,
+      "coupons": []
+    },
+    {
+      "id": "cust-12",
+      "name": "임도현",
+      "phone": "010-2020-4848",
+      "email": "dohyun.lim@example.com",
+      "gender": "male",
+      "birth_date": "2002-09-03",
+      "marketing_consent": true,
+      "purchase_count": 0,
+      "total_spent": 0,
+      "last_order_at": null,
+      "memo": "인스타그램 광고 통해 단골 등록",
+      "created_at": "2026-11-12T09:40:00+09:00",
+      "tags": [
+        "#신규회원",
+        "#인스타유입"
+      ],
+      "points": 1000,
+      "stamps": 1,
+      "avg_cycle_days": null,
+      "last_contacted_at": null,
+      "coupons": [
+        "WELCOME3000"
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1",
+      "order_number": "GD-20261111-801",
+      "customer_id": "cust-6",
+      "customer_name": "강민수",
+      "customer_phone": "010-6677-8899",
+      "shipping_address": "서울 강남구 테헤란로 152, 8층 (커피메이커용 분쇄 요청)",
+      "product_id": "prod-1",
+      "product_name": "시그니처 벨벳 블렌드 원두 500g",
+      "quantity": 2,
+      "amount": 39600,
+      "payment_method": "토스페이먼츠 카드결제",
+      "status": "PAID",
+      "created_at": "2026-11-11T13:45:00+09:00"
+    },
+    {
+      "id": "ord-2",
+      "order_number": "GD-20261108-742",
+      "customer_id": "cust-1",
+      "customer_name": "김지현",
+      "customer_phone": "010-2345-6789",
+      "shipping_address": "서울 성동구 왕십리로 88, 102동 1403호 (핸드드립용 분쇄)",
+      "product_id": "prod-2",
+      "product_name": "로아크 모닝 스페셜티 드립백 선물세트 (14개입)",
+      "quantity": 1,
+      "amount": 18500,
+      "payment_method": "토스 간편결제",
+      "status": "SHIPPING",
+      "created_at": "2026-11-08T11:20:00+09:00"
+    },
+    {
+      "id": "ord-3",
+      "order_number": "GD-20261102-689",
+      "customer_id": "cust-2",
+      "customer_name": "이준호",
+      "customer_phone": "010-8765-4321",
+      "shipping_address": "경기 성남시 분당구 판교역로 235",
+      "product_id": "prod-3",
+      "product_name": "에티오피아 예가체프 콜드브루 원액 500ml",
+      "quantity": 2,
+      "amount": 33800,
+      "payment_method": "토스페이먼츠 카드결제",
+      "status": "COMPLETED",
+      "created_at": "2026-11-02T15:40:00+09:00"
+    }
+  ],
+  "crmLogs": [
+    {
+      "id": "log-1794489945768",
+      "segment_name": "전체 가두리 고객",
+      "message": "[로아크빈즈 ROAQBEANS] #{name} 단골님! 오늘 하루만 사용 가능한 단골 전용 3,000원 시크릿 할인 혜택을 챙겨드렸어요. 지금 자사몰에서 확인해 보세요!",
+      "recipient_count": 8,
+      "is_simulation": true,
+      "created_at": "2026-11-12T13:25:45.768Z"
+    },
+    {
+      "id": "log-1",
+      "segment_name": "👑 찐단골 VIP (3회 이상)",
+      "message": "[로아크빈즈 ROAQBEANS] #{name} 단골님! 비 오는 수요일, 갓 볶은 원두 생각나시죠? 오늘 밤 자정까지 VIP 전용 3,000원 시크릿 할인코드 [RAIN3000]을 드립니다.",
+      "recipient_count": 4,
+      "is_simulation": true,
+      "created_at": "2026-11-05T14:00:00+09:00"
+    }
+  ],
+  "popups": [
+    {
+      "id": "pop-1",
+      "badge": "세이닉 SAYNIC 회원 혜택",
+      "title": "회원가입 시 3,000원 할인 쿠폰 즉시 지급!",
+      "content": "Safe Life, Nice Living. 안전한 일상, 기분 좋은 생활.\n세이닉 공식몰 가입 후 가열식·초음파 가습기 특별 혜택을 만나보세요!\n5만 원 이상 구매 시 무료배송으로 안전하게 발송됩니다.",
+      "image_url": "/images/saynic-banner-main.png",
+      "button_text": "세이닉 가습기 보러가기",
+      "link_url": "#products",
+      "theme": "light",
+      "is_active": true,
+      "created_at": "2026-12-22T09:00:00+09:00"
+    },
+    {
+      "id": "pop-2",
+      "badge": "배송 안내",
+      "title": "기본 배송비 2,500원 · 50,000원 이상 무료배송",
+      "content": "평균 배송 기간은 3일 ~ 7일이며, 평일 09:00 - 18:00 (점심 12:30 - 13:30) 고객센터를 운영합니다.",
+      "image_url": "",
+      "button_text": "자주 묻는 질문 확인하기",
+      "link_url": "#faq",
+      "theme": "navy",
+      "is_active": false,
+      "created_at": "2026-12-22T09:00:00+09:00"
+    }
+  ],
+  "boardPosts": [
+    {
+      "id": "post-sn-1",
+      "type": "notice",
+      "title": "[공지] 세이닉 SAYNIC 공식 자사몰 안내 및 회원 혜택",
+      "content": "안녕하세요, 세이닉 SAYNIC입니다.\n'Safe Life, Nice Living. 안전한 일상, 기분 좋은 생활'이라는 슬로건 아래 가습기부터 계절·생활가전 전반까지 미니멀하고 믿을 수 있는 제품을 선보이겠습니다.\n\n1) 기본 배송비 2,500원 / 50,000원 이상 무료배송\n2) 신규 가입 3,000원 할인 쿠폰 혜택\n3) 고객센터 평일 09:00-18:00 (점심 12:30-13:30) · 010-2840-5433",
+      "author_name": "세이닉 운영팀",
+      "author_phone": "",
+      "is_pinned": true,
+      "reply_content": null,
+      "replied_at": null,
+      "views": 1,
+      "created_at": "2026-12-22T09:00:00+09:00"
+    },
+    {
+      "id": "post-sn-2",
+      "type": "notice",
+      "title": "배송 · 교환 · 반품 기본 안내",
+      "content": "배송 방법: 택배 (전국 지역, 산간·도서지역 별도 추가금 발생 가능)\n배송 비용: 2,500원 (50,000원 이상 무료배송)\n배송 기간: 3일 ~ 7일\n교환/반품: 상품 수령 후 7일 이내 신청 가능 (단순 변심 시 고객 부담)",
+      "author_name": "세이닉 운영팀",
+      "author_phone": "",
+      "is_pinned": false,
+      "reply_content": null,
+      "replied_at": null,
+      "views": 1,
+      "created_at": "2026-12-22T09:05:00+09:00"
+    },
+    {
+      "id": "post-sn-3",
+      "type": "free",
+      "title": "세이닉 가열식 vs 초음파 가습기 선택 팁",
+      "content": "아이 방이나 거실에서 따뜻한 수분과 안정적인 가습을 원하신다면 '세이닉 가열식 가습기'를, 책상·침실 등에서 간편하고 부담 없이 쾌적한 습도를 더하고 싶으시다면 '세이닉 초음파 가습기'를 추천드립니다.",
+      "author_name": "세이닉 운영팀",
+      "author_phone": "",
+      "is_pinned": false,
+      "reply_content": null,
+      "replied_at": null,
+      "views": 1,
+      "likes": 0,
+      "comments": [],
+      "created_at": "2026-12-22T09:10:00+09:00"
+    }
+  ],
+  "dailyMetrics": [
+    {
+      "date": "2026-11-06",
+      "visitors": 42,
+      "pageViews": 98,
+      "mobile": 31,
+      "desktop": 11
+    },
+    {
+      "date": "2026-11-07",
+      "visitors": 58,
+      "pageViews": 134,
+      "mobile": 44,
+      "desktop": 14
+    },
+    {
+      "date": "2026-11-08",
+      "visitors": 76,
+      "pageViews": 189,
+      "mobile": 59,
+      "desktop": 17
+    },
+    {
+      "date": "2026-11-09",
+      "visitors": 63,
+      "pageViews": 145,
+      "mobile": 48,
+      "desktop": 15
+    },
+    {
+      "date": "2026-11-10",
+      "visitors": 89,
+      "pageViews": 212,
+      "mobile": 67,
+      "desktop": 22
+    },
+    {
+      "date": "2026-11-11",
+      "visitors": 114,
+      "pageViews": 276,
+      "mobile": 86,
+      "desktop": 28
+    },
+    {
+      "date": "2026-11-12",
+      "visitors": 129,
+      "pageViews": 265,
+      "mobile": 71,
+      "desktop": 58
+    },
+    {
+      "date": "2026-11-13",
+      "visitors": 21,
+      "pageViews": 21,
+      "mobile": 0,
+      "desktop": 21
+    },
+    {
+      "date": "2026-11-14",
+      "visitors": 68,
+      "pageViews": 68,
+      "mobile": 0,
+      "desktop": 68
+    },
+    {
+      "date": "2026-12-22",
+      "visitors": 3,
+      "pageViews": 3,
+      "mobile": 0,
+      "desktop": 3
+    }
+  ],
+  "productClicks": [
+    {
+      "productId": "prod-1",
+      "clicks": 168
+    },
+    {
+      "productId": "prod-2",
+      "clicks": 124
+    },
+    {
+      "productId": "prod-3",
+      "clicks": 90
+    }
+  ],
+  "customCoupons": []
+}
