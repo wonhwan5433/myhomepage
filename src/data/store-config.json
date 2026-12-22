@@ -1,211 +1,331 @@
 {
-  "brand": {
-    "name": "세이닉 SAYNIC",
-    "logoUrl": "/images/saynic-logo-trimmed.png",
-    "slogan": "Safe Life, Nice Living. | 안전한 일상, 기분 좋은 생활",
-    "category": "계절 · 생활가전",
-    "layoutStyle": "minimal",
-    "primaryColor": "#3A3A3A",
-    "heroBadge": "5만 원 이상 무료배송 · 카카오톡 1초 가입 3,000원 쿠폰",
-    "heroTitle": "Safe Life, Nice Living.\n안전한 일상, 기분 좋은 생활",
-    "heroSubtitle": "더 쾌적한 공간, 더 편안한 일상.\n가습기를 시작으로 선풍기, 에어컨, 전기히터 등 계절가전과 생활가전 전반에 세이닉만의 미니멀한 큐레이션을 담습니다.",
-    "heroImage": "/images/saynic-brand-story.jpg",
-    "ctaText": "세이닉 제품 둘러보기",
-    "productSectionBadge": "BEST & ONLY LINEUP",
-    "productSectionTitle": "세이닉 대표 가습기 라인업",
-    "productSectionSubtitle": "불필요한 요소는 덜어내고 꼭 필요한 기능과 디자인만 남겼습니다.",
-    "navLabels": {
-      "products": "SHOP",
-      "usp": "BRAND VALUE",
-      "about": "ABOUT",
-      "photoReviews": "GALLERY",
-      "community": "COMMUNITY"
-    }
-  },
-  "products": [
-    {
-      "id": "prod-saynic-heated",
-      "badge": "BEST",
-      "categoryTag": "가열식 가습기",
-      "name": "세이닉 가열식 가습기",
-      "summary": "따뜻한 수분으로 매일 머무는 공간을 더욱 촉촉하게 채우는 가열식 가습기",
-      "description": "불필요한 요소보다 필요한 선택에 집중하는 세이닉의 미니멀한 큐레이션. 아기방과 거실 어디에 두어도 차분하게 어우러지는 화이트 톤 디자인입니다.",
-      "originalPrice": 149000,
-      "price": 78800,
-      "imageUrl": "/images/saynic-heated-main.jpg",
-      "inStock": true
-    },
-    {
-      "id": "prod-saynic-ultrasonic",
-      "badge": "인기",
-      "categoryTag": "초음파 가습기",
-      "name": "세이닉 초음파 가습기",
-      "summary": "섬세한 수분으로 완성하는 쾌적한 일상의 미니멀 초음파 가습기",
-      "description": "일상 공간에 간편하게 습도를 더하는 초음파 가습기입니다. 기능과 아름다움을 함께 고려해 책상·침실·거실 어디에나 자연스럽게 녹아듭니다.",
-      "originalPrice": 42000,
-      "price": 16500,
-      "imageUrl": "/images/saynic-ultrasonic-main.jpg",
-      "inStock": true
-    }
-  ],
-  "sections": {
-    "about": {
-      "enabled": true,
-      "badge": "ABOUT SAYNIC",
-      "title": "당신의 일상에, SAYNIC\nSafe Life, Nice Living.",
-      "description": "쾌적한 공간에서 시작되는 기분 좋은 일상. 세이닉은 당신의 공간에 건강한 촉촉함을 더합니다.\n가습기뿐 아니라 선풍기, 에어컨, 전기히터 등 계절가전과 향후 생활가전 전반으로 확장하며 '안전한 일상, 기분 좋은 생활'을 이어갑니다.",
-      "imageUrl": "/images/saynic-heated-main.jpg",
-      "stats": [
-        {
-          "label": "무료배송 기준",
-          "value": "5만 원+"
-        },
-        {
-          "label": "신규 가입 쿠폰",
-          "value": "3,000원"
-        },
-        {
-          "label": "CS 운영시간",
-          "value": "09-18시"
-        }
-      ]
-    },
-    "usp": {
-      "enabled": true,
-      "title": "세이닉이 지키는 3가지 기준",
-      "subtitle": "Safe Life, Nice Living. 안전한 일상과 기분 좋은 생활을 위한 약속입니다.",
-      "items": [
-        {
-          "icon": "ShieldCheck",
-          "title": "안전을 최우선으로 한 설계",
-          "desc": "가족이 머무는 침실과 거실, 아이방까지 매일 안심하고 사용할 수 있는 생활가전을 만듭니다."
-        },
-        {
-          "icon": "Sparkles",
-          "title": "미니멀함 속 최고의 선택",
-          "desc": "불필요한 장식과 복잡한 요소를 덜어내고 공간과 자연스럽게 어우러지는 본질에 집중합니다."
-        },
-        {
-          "icon": "HeartHandshake",
-          "title": "빠른 배송 & 친절한 고객센터",
-          "desc": "5만 원 이상 무료배송(기본 2,500원)과 평일 09:00-18:00 전담 CS로 끝까지 책임집니다."
-        }
-      ]
-    },
-    "reviews": {
-      "enabled": true,
-      "title": "세이닉과 함께하는 공간 이야기",
-      "subtitle": "예시 후기입니다. 실제 고객 후기가 쌓이면 관리자 화면에서 언제든 교체하실 수 있습니다.",
-      "items": [
-        {
-          "id": "rev-sn1",
-          "author": "안내 예시",
-          "tag": "세이닉 가열식 가습기",
-          "rating": 5,
-          "content": "화이트 톤 디자인이 거실과 아기방 인테리어에 차분하게 어울려 만족스럽게 사용하고 있습니다."
-        },
-        {
-          "id": "rev-sn2",
-          "author": "안내 예시",
-          "tag": "세이닉 초음파 가습기",
-          "rating": 5,
-          "content": "직관적인 다이얼 조작과 깔끔한 외관 덕분에 침대 옆이나 책상 위에 두기 딱 좋아요."
-        },
-        {
-          "id": "rev-sn3",
-          "author": "안내 예시",
-          "tag": "SAYNIC 브랜드",
-          "rating": 5,
-          "content": "미니멀한 가전을 찾다가 알게 된 브랜드인데 앞으로 나올 계절가전도 기대됩니다."
-        }
-      ]
-    },
-    "photoReviews": {
-      "enabled": true,
-      "badge": "SAYNIC GALLERY",
-      "title": "세이닉 공간 연출 갤러리",
-      "subtitle": "실제 세이닉 공식 제품 사진으로 구성한 미리보기입니다. 고객 포토 후기도 바로 올릴 수 있습니다.",
-      "items": [
-        {
-          "id": "prsn-1",
-          "author": "SAYNIC Official",
-          "productName": "세이닉 가열식 가습기",
-          "rating": 5,
-          "imageUrl": "/images/saynic-heated-main.jpg",
-          "content": "아이와 함께하는 공간에 따뜻한 수분을 채우는 세이닉 가열식 가습기",
-          "likes": 0,
-          "createdAt": "2026-12-01"
-        },
-        {
-          "id": "prsn-2",
-          "author": "SAYNIC Official",
-          "productName": "세이닉 초음파 가습기",
-          "rating": 5,
-          "imageUrl": "/images/saynic-ultrasonic-main.jpg",
-          "content": "은은한 햇살 아래 놓인 미니멀한 실루엣의 세이닉 초음파 가습기",
-          "likes": 0,
-          "createdAt": "2026-11-25"
-        },
-        {
-          "id": "prsn-3",
-          "author": "SAYNIC Official",
-          "productName": "세이닉 가열식 가습기",
-          "rating": 5,
-          "imageUrl": "/images/saynic-brand-story.jpg",
-          "content": "거실 소파 옆 스툴에 자연스럽게 어우러지는 라이프스타일 무드",
-          "likes": 0,
-          "createdAt": "2026-11-25"
-        },
-        {
-          "id": "prsn-4",
-          "author": "SAYNIC Official",
-          "productName": "세이닉 초음파 가습기",
-          "rating": 5,
-          "imageUrl": "/images/saynic-ultrasonic-prod.png",
-          "content": "군더더기 없는 다이얼 인터페이스와 반투명 물통 디자인",
-          "likes": 0,
-          "createdAt": "2026-11-25"
-        }
-      ]
-    },
-    "community": {
-      "enabled": true,
-      "badge": "SAYNIC LOUNGE",
-      "title": "세이닉 커뮤니티 · 고객 문의",
-      "subtitle": "공지사항, 제품 사용 팁, 1:1 문의를 이곳에서 확인하고 남겨주세요.",
-      "enableFreeBoard": true,
-      "enableNotice": true,
-      "enableQna": true
-    },
-    "faq": {
-      "enabled": true,
-      "title": "자주 묻는 질문 (FAQ)",
-      "items": [
-        {
-          "id": "faq-sn1",
-          "question": "배송비와 배송 기간은 어떻게 되나요?",
-          "answer": "기본 배송비는 2,500원이며, 50,000원 이상 구매 시 무료배송으로 발송됩니다. 평균 배송 기간은 3일 ~ 7일이며, 도서·산간 지역은 별도 추가 비용이 발생할 수 있습니다."
-        },
-        {
-          "id": "faq-sn2",
-          "question": "교환 및 반품 기준이 궁금합니다.",
-          "answer": "상품 수령 후 7일 이내에 교환·반품 신청이 가능합니다. 단순 변심에 의한 교환·반품 시 왕복 배송비는 고객님 부담이며, 제품 훼손 또는 사용 흔적이 있는 경우 처리가 어려울 수 있습니다."
-        },
-        {
-          "id": "faq-sn3",
-          "question": "고객센터 운영시간과 문의 채널을 알려주세요.",
-          "answer": "평일 오전 9:00 ~ 오후 6:00 (점심시간 12:30 ~ 13:30) 운영하며, 전화(010-2840-5433) 또는 이메일(saynickorea@gmail.com)로 편하게 문의하실 수 있습니다."
-        }
-      ]
-    }
-  },
-  "company": {
-    "companyName": "세이닉",
-    "ceoName": "최지환",
-    "businessNumber": "509-04-54995 · 통신판매업 제 2025-경북칠곡-0085호",
-    "phone": "010-2840-5433",
-    "address": "39910 경상북도 칠곡군 왜관읍 2산업단지2길 16 201호",
-    "hours": "평일 09:00 - 18:00 (점심 12:30 - 13:30) · saynickorea@gmail.com",
-    "instagram": ""
-  }
+    "brand":  {
+                  "name":  "세이닉 SAYNIC",
+                  "logoUrl":  "/images/saynic-logo-trimmed.png",
+                  "slogan":  "Safe Life, Nice Living. | 안전한 일상, 기분 좋은 생활",
+                  "category":  "계절 · 생활가전",
+                  "layoutStyle":  "minimal",
+                  "primaryColor":  "#3A3A3A",
+                  "heroBadge":  "5만 원 이상 무료배송 · 카카오톡 1초 가입 3,000원 쿠폰",
+                  "heroTitle":  "Safe Life, Nice Living.\n안전한 일상, 기분 좋은 생활",
+                  "heroSubtitle":  "더 쾌적한 공간, 더 편안한 일상.\n가습기를 시작으로 선풍기, 에어컨, 전기히터 등 계절가전과 생활가전 전반에 세이닉만의 미니멀한 큐레이션을 담습니다.",
+                  "heroImage":  "/images/saynic-brand-story.jpg",
+                  "ctaText":  "세이닉 제품 둘러보기",
+                  "productSectionBadge":  "BEST \u0026 ONLY LINEUP",
+                  "productSectionTitle":  "세이닉 대표 가습기 라인업",
+                  "productSectionSubtitle":  "불필요한 요소는 덜어내고 꼭 필요한 기능과 디자인만 남겼습니다.",
+                  "navLabels":  {
+                                    "products":  "SHOP",
+                                    "usp":  "BRAND VALUE",
+                                    "about":  "ABOUT",
+                                    "photoReviews":  "GALLERY",
+                                    "community":  "COMMUNITY"
+                                }
+              },
+    "products":  [
+                     {
+                         "id":  "prod-saynic-heated",
+                         "badge":  "BEST",
+                         "categoryTag":  "가열식 가습기",
+                         "name":  "세이닉 가열식 가습기",
+                         "summary":  "따뜻한 수분으로 매일 머무는 공간을 더욱 촉촉하게 채우는 가열식 가습기",
+                         "description":  "불필요한 요소보다 필요한 선택에 집중하는 세이닉의 미니멀한 큐레이션. 아기방과 거실 어디에 두어도 차분하게 어우러지는 화이트 톤 디자인입니다.",
+                         "originalPrice":  149000,
+                         "price":  78800,
+                         "imageUrl":  "/images/saynic-heated-main.jpg",
+                         "inStock":  true,
+                         "galleryImages":  [
+                                               "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/product/big/20261201/70664aa252473e69317f07fa6c01ebfe.png",
+                                               "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/product/extra/big/20261125/222b0870b152f80e103f24cc90f77399.png",
+                                               "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/product/extra/big/20261125/15d9caa43a6d3ba248a289a8b0596493.png",
+                                               "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/product/extra/big/20261125/9cc951f7fb23e89a0b7003896435c264.png",
+                                               "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/product/extra/big/20261125/269ef39bf1026d0f59e95320b137b7a3.png"
+                                           ],
+                         "detailImages":  [
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/fb52d10b968a9575fbe4f06c1c521634.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/7eeb0bb0d8b105243b3202f8cb789a0f.gif",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/9e5fc37147801f6338e7c8ba0546b407.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/ea61273165935f36bbf528a418f94af5.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/5b7496af104de76b551f100a168cade2.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/54e18a0a5162e0ab68ce07066231cbba.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/a8eec3370fd354b05d793318698199d2.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/94b8ceaafad792715b8ee0570da21200.gif",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/534977936a73f12531e448f346aacee5.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/3ed3068a5a7b42d56c50f22f5f7f7f34.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/de86039dff8d9ca39033c23f3e3eea2d.gif",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/aa40848552e992fd335ddf5b748459ce.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/d0c30dddb7350ada299013ece6de2827.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/a83e7bbec6a43e7766d7c0328d855304.gif",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/630345ef825a22b9d384d0cccc37ceff.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/0e09048e36ba79ded0f1d31bbcab3523.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/ecd7801f4154f5e2022434cb4ddd1585.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/74be1162d17c43626296e7ea5efc0ab3.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/b7c1ece315823ddb09d91b222b06fee0.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/6b19a33457c13707731631c12e4fc9cb.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/49eaf1820bd53ea77ac200fb005704fc.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/ea786737319447109b818e7c00e66f23.gif",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/e1f2ea48e67be447f4e8e8d63b5f293b.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/aa7f5cf0a5f9cad853774603fe2bdf10.gif",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/8d0fe338973efc2b5e49fe2654e104c0.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/7cd25fa9d1ec759ed2e87ce4756b9323.gif",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/9dd3bc3eb77e2b97914b966f20bdf75e.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/6937e95657427b610ef1d7c6855a99e2.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/46466a3ec6eef2891e3293440da3c340.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/ab51e4782b782161771704a800d3cc76.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/c14750b9e8d42480bcc60a00519f68fa.gif",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/212343dc35050310cbe306492cc43aba.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/6daa6a457e4d2f15f35165bfa19df6d2.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/c819b765d81808b57210881998e4c6af.gif",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/b90f20e376bcb5a089f57406fc71f7b3.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/c461adc07dd186f028a66626cffecb35.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/36ad76c0be73d05b57027b3056fd3200.gif",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/5cc44bb132cd23a46dfd77f34b801d7a.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/4421df7e0a5108618051c12a12860b5f.gif",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/2dc761b2d3919e1a9f54c218fbec68bc.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/fb47b91977a91b9c2eb954c466b84c97.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/d08b7e246c6c51704f68f1a3eb894537.gif",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/306d770ae2a7baf244ce02a8e1fc700d.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/e62e0d76ee63b643a7a65fe7e3668dc5.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/f8b61b690b7184c3e5a05b0cc83379cf.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/55ca26ff2dff7c9347c8e91edf3d8322.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/80ee8297eeb869d297d454b40d28eee9.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/d05d3499df0cd265383597f5c0245283.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/4588811a33027e0b5d95eb7e32fc8d20.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/07caef82d53d2da310100b09f6d9b568.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/9477dbba21ff1529d86af1693a1e2771.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/55a18ac68cdfb647b019e7908c546dc2.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/7dc102993ca26a9167d0ba29dcdc9bcd.jpg"
+                                          ],
+                         "originUrl":  "https://saynic.cafe24.com/product/세이닉-가열식-가습기/10/category/29/display/1/"
+                     },
+                     {
+                         "id":  "prod-saynic-ultrasonic",
+                         "badge":  "인기",
+                         "categoryTag":  "초음파 가습기",
+                         "name":  "세이닉 초음파 가습기",
+                         "summary":  "섬세한 수분으로 완성하는 쾌적한 일상의 미니멀 초음파 가습기",
+                         "description":  "일상 공간에 간편하게 습도를 더하는 초음파 가습기입니다. 기능과 아름다움을 함께 고려해 책상·침실·거실 어디에나 자연스럽게 녹아듭니다.",
+                         "originalPrice":  42000,
+                         "price":  16500,
+                         "imageUrl":  "/images/saynic-ultrasonic-main.jpg",
+                         "inStock":  true,
+                         "galleryImages":  [
+                                               "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/product/big/20261125/e9192ff52c22e9de7532338a54dabccd.png",
+                                               "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/product/extra/big/20261125/c16a0864930abe995583936cfc844cb7.png",
+                                               "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/product/extra/big/20261125/063e23074f2ee8234dee616c79f655b5.png",
+                                               "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/product/extra/big/20261125/1a9d2cdeeba0a650363ef691ac89a04f.png",
+                                               "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/product/extra/big/20261125/ab4b631ebd304cb595f5c3274707dfda.png",
+                                               "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/product/extra/big/20261125/865d838aeb96b60927401e7e7b2632f7.png",
+                                               "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/product/extra/big/20261125/e1318a6c6b37fd269c556ce432c64518.png",
+                                               "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/product/extra/big/20261125/682bb0389fab200ef50c9993a675e973.png",
+                                               "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/product/extra/big/20261125/7a722be0a3066a7914f9b9255b627c42.png"
+                                           ],
+                         "detailImages":  [
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/0b90d205909ea617a755c1cda70208da.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/c5e4b7a04175b8eace4c9ab311e5185a.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/dd21816ad196eff54f8461e694517457.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/5ef15778ab9499b31ddf80a8329996e1.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/522a785e16fcf94ee69c20e9e5cd312d.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/623bfbbd9d317bc7d35e444e04f0e385.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/3ebb4ef5c80a83b3c1f192786f0609ee.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/6de0e794ea4bdf63037d0881c37a8056.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/df831850b970aef9421643a1697ae17f.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/62f270c930929ba5206aa497a1c5ffb6.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/e5608655e3ec35dff5b9eef18bcc6875.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/195a2abe8e8037d0ee97841fe1a24c1b.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/971b5d4cfcd2fc8423371da749bcd646.gif",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/e1a7e3d18dd808d9513e71707608871a.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/e85d3b31c905f1396ba2127f92fe3ca3.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/03dc3ea46699537d1be36cb42056f99c.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/5c801f02f5aa8eb357c9b00ad268b0e7.gif",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/cabffe45578f4799ab41263e866e6b15.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/c67e33140b328cfb2442d5d09147d406.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/546435040d3017a902adb0352bef7168.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/33aca236daea1d25d6499918c5132867.gif",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/4da9d72110c5cb2784db87c1dcbe2f8b.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/362e7679dd08afb96e0bbfeba6ab7ee4.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/1dfe6c87504c65755255b0cc50f03653.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/4a1a3c6f87c3341b24bc415c01b53b14.gif",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/061d7bf69f1372005cfb219fccec61c0.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/02425989e1652904f1a3834338ac072e.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/7b93030078e0cf957652186abd55952f.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/e5fd6e120f5c56d35c1cf47282e8f2ea.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/47a98616953585c73a7f70751d3fecd0.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/f48ca1f24155190c806f9c1d8bba0942.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/d33e633a7f59f43633b8360149adc080.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/06459890f8467d4c9bcc65649e430986.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/67490284b74e044ba7a5216028a18843.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/5dc23b320e8722fb71cd91386f101cfd.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/f105f47b97b7f2a0bf6e2c97d0940207.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/3755caa9752acbb3c69dd0861fd16bb0.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/cae10c2945ed7ec7f79b20402836e8d8.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/5885b68db42d61ddb87230bcb186dca3.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/843078efe9556ae50b496185fead9293.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/300c739917fb1ccdf6c74a4a3cd86825.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/b752a5c7a29dba3eabda44467e5375c8.jpg",
+                                              "https://ecimg.cafe24img.com/pg3657b35895496056/saynic/web/upload/NNEditor/20261201/4c7718ed7e29a8451c15b7e2d27bf098.jpg"
+                                          ],
+                         "originUrl":  "https://saynic.cafe24.com/product/세이닉-초음파-가습기/9/category/29/display/1/"
+                     }
+                 ],
+    "sections":  {
+                     "about":  {
+                                   "enabled":  true,
+                                   "badge":  "ABOUT SAYNIC",
+                                   "title":  "당신의 일상에, SAYNIC\nSafe Life, Nice Living.",
+                                   "description":  "쾌적한 공간에서 시작되는 기분 좋은 일상. 세이닉은 당신의 공간에 건강한 촉촉함을 더합니다.\n가습기뿐 아니라 선풍기, 에어컨, 전기히터 등 계절가전과 향후 생활가전 전반으로 확장하며 \u0027안전한 일상, 기분 좋은 생활\u0027을 이어갑니다.",
+                                   "imageUrl":  "/images/saynic-heated-main.jpg",
+                                   "stats":  [
+                                                 {
+                                                     "label":  "무료배송 기준",
+                                                     "value":  "5만 원+"
+                                                 },
+                                                 {
+                                                     "label":  "신규 가입 쿠폰",
+                                                     "value":  "3,000원"
+                                                 },
+                                                 {
+                                                     "label":  "CS 운영시간",
+                                                     "value":  "09-18시"
+                                                 }
+                                             ]
+                               },
+                     "usp":  {
+                                 "enabled":  true,
+                                 "title":  "세이닉이 지키는 3가지 기준",
+                                 "subtitle":  "Safe Life, Nice Living. 안전한 일상과 기분 좋은 생활을 위한 약속입니다.",
+                                 "items":  [
+                                               {
+                                                   "icon":  "ShieldCheck",
+                                                   "title":  "안전을 최우선으로 한 설계",
+                                                   "desc":  "가족이 머무는 침실과 거실, 아이방까지 매일 안심하고 사용할 수 있는 생활가전을 만듭니다."
+                                               },
+                                               {
+                                                   "icon":  "Sparkles",
+                                                   "title":  "미니멀함 속 최고의 선택",
+                                                   "desc":  "불필요한 장식과 복잡한 요소를 덜어내고 공간과 자연스럽게 어우러지는 본질에 집중합니다."
+                                               },
+                                               {
+                                                   "icon":  "HeartHandshake",
+                                                   "title":  "빠른 배송 \u0026 친절한 고객센터",
+                                                   "desc":  "5만 원 이상 무료배송(기본 2,500원)과 평일 09:00-18:00 전담 CS로 끝까지 책임집니다."
+                                               }
+                                           ]
+                             },
+                     "reviews":  {
+                                     "enabled":  true,
+                                     "title":  "세이닉과 함께하는 공간 이야기",
+                                     "subtitle":  "예시 후기입니다. 실제 고객 후기가 쌓이면 관리자 화면에서 언제든 교체하실 수 있습니다.",
+                                     "items":  [
+                                                   {
+                                                       "id":  "rev-sn1",
+                                                       "author":  "안내 예시",
+                                                       "tag":  "세이닉 가열식 가습기",
+                                                       "rating":  5,
+                                                       "content":  "화이트 톤 디자인이 거실과 아기방 인테리어에 차분하게 어울려 만족스럽게 사용하고 있습니다."
+                                                   },
+                                                   {
+                                                       "id":  "rev-sn2",
+                                                       "author":  "안내 예시",
+                                                       "tag":  "세이닉 초음파 가습기",
+                                                       "rating":  5,
+                                                       "content":  "직관적인 다이얼 조작과 깔끔한 외관 덕분에 침대 옆이나 책상 위에 두기 딱 좋아요."
+                                                   },
+                                                   {
+                                                       "id":  "rev-sn3",
+                                                       "author":  "안내 예시",
+                                                       "tag":  "SAYNIC 브랜드",
+                                                       "rating":  5,
+                                                       "content":  "미니멀한 가전을 찾다가 알게 된 브랜드인데 앞으로 나올 계절가전도 기대됩니다."
+                                                   }
+                                               ]
+                                 },
+                     "photoReviews":  {
+                                          "enabled":  true,
+                                          "badge":  "SAYNIC GALLERY",
+                                          "title":  "세이닉 공간 연출 갤러리",
+                                          "subtitle":  "실제 세이닉 공식 제품 사진으로 구성한 미리보기입니다. 고객 포토 후기도 바로 올릴 수 있습니다.",
+                                          "items":  [
+                                                        {
+                                                            "id":  "prsn-1",
+                                                            "author":  "SAYNIC Official",
+                                                            "productName":  "세이닉 가열식 가습기",
+                                                            "rating":  5,
+                                                            "imageUrl":  "/images/saynic-heated-main.jpg",
+                                                            "content":  "아이와 함께하는 공간에 따뜻한 수분을 채우는 세이닉 가열식 가습기",
+                                                            "likes":  0,
+                                                            "createdAt":  "2026-12-01"
+                                                        },
+                                                        {
+                                                            "id":  "prsn-2",
+                                                            "author":  "SAYNIC Official",
+                                                            "productName":  "세이닉 초음파 가습기",
+                                                            "rating":  5,
+                                                            "imageUrl":  "/images/saynic-ultrasonic-main.jpg",
+                                                            "content":  "은은한 햇살 아래 놓인 미니멀한 실루엣의 세이닉 초음파 가습기",
+                                                            "likes":  0,
+                                                            "createdAt":  "2026-11-25"
+                                                        },
+                                                        {
+                                                            "id":  "prsn-3",
+                                                            "author":  "SAYNIC Official",
+                                                            "productName":  "세이닉 가열식 가습기",
+                                                            "rating":  5,
+                                                            "imageUrl":  "/images/saynic-brand-story.jpg",
+                                                            "content":  "거실 소파 옆 스툴에 자연스럽게 어우러지는 라이프스타일 무드",
+                                                            "likes":  0,
+                                                            "createdAt":  "2026-11-25"
+                                                        },
+                                                        {
+                                                            "id":  "prsn-4",
+                                                            "author":  "SAYNIC Official",
+                                                            "productName":  "세이닉 초음파 가습기",
+                                                            "rating":  5,
+                                                            "imageUrl":  "/images/saynic-ultrasonic-prod.png",
+                                                            "content":  "군더더기 없는 다이얼 인터페이스와 반투명 물통 디자인",
+                                                            "likes":  0,
+                                                            "createdAt":  "2026-11-25"
+                                                        }
+                                                    ]
+                                      },
+                     "community":  {
+                                       "enabled":  true,
+                                       "badge":  "SAYNIC LOUNGE",
+                                       "title":  "세이닉 커뮤니티 · 고객 문의",
+                                       "subtitle":  "공지사항, 제품 사용 팁, 1:1 문의를 이곳에서 확인하고 남겨주세요.",
+                                       "enableFreeBoard":  true,
+                                       "enableNotice":  true,
+                                       "enableQna":  true
+                                   },
+                     "faq":  {
+                                 "enabled":  true,
+                                 "title":  "자주 묻는 질문 (FAQ)",
+                                 "items":  [
+                                               {
+                                                   "id":  "faq-sn1",
+                                                   "question":  "배송비와 배송 기간은 어떻게 되나요?",
+                                                   "answer":  "기본 배송비는 2,500원이며, 50,000원 이상 구매 시 무료배송으로 발송됩니다. 평균 배송 기간은 3일 ~ 7일이며, 도서·산간 지역은 별도 추가 비용이 발생할 수 있습니다."
+                                               },
+                                               {
+                                                   "id":  "faq-sn2",
+                                                   "question":  "교환 및 반품 기준이 궁금합니다.",
+                                                   "answer":  "상품 수령 후 7일 이내에 교환·반품 신청이 가능합니다. 단순 변심에 의한 교환·반품 시 왕복 배송비는 고객님 부담이며, 제품 훼손 또는 사용 흔적이 있는 경우 처리가 어려울 수 있습니다."
+                                               },
+                                               {
+                                                   "id":  "faq-sn3",
+                                                   "question":  "고객센터 운영시간과 문의 채널을 알려주세요.",
+                                                   "answer":  "평일 오전 9:00 ~ 오후 6:00 (점심시간 12:30 ~ 13:30) 운영하며, 전화(010-2840-5433) 또는 이메일(saynickorea@gmail.com)로 편하게 문의하실 수 있습니다."
+                                               }
+                                           ]
+                             }
+                 },
+    "company":  {
+                    "companyName":  "세이닉",
+                    "ceoName":  "최지환",
+                    "businessNumber":  "509-04-54995 · 통신판매업 제 2025-경북칠곡-0085호",
+                    "phone":  "010-2840-5433",
+                    "address":  "39910 경상북도 칠곡군 왜관읍 2산업단지2길 16 201호",
+                    "hours":  "평일 09:00 - 18:00 (점심 12:30 - 13:30) · saynickorea@gmail.com",
+                    "instagram":  ""
+                }
 }

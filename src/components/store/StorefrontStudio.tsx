@@ -944,7 +944,11 @@ export default function StorefrontStudio({
                       id={`product-card-${prod.id}`}
                       className="group flex flex-col"
                     >
-                      <div className="relative aspect-square overflow-hidden rounded-2xl bg-slate-100">
+                      <Link
+                        href={`/products/${prod.id}`}
+                        className="relative block aspect-square overflow-hidden rounded-2xl bg-slate-100"
+                        aria-label={`${prod.name} 상세페이지 보기`}
+                      >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
                           src={prod.imageUrl}
@@ -969,7 +973,7 @@ export default function StorefrontStudio({
                             </span>
                           )}
                         </div>
-                      </div>
+                      </Link>
 
                       <div className="mt-3 flex flex-1 flex-col">
                         <span
@@ -982,7 +986,9 @@ export default function StorefrontStudio({
                           id={`product-name-${prod.id}`}
                           className="mt-0.5 line-clamp-1 text-sm font-semibold text-slate-900"
                         >
-                          {prod.name}
+                          <Link href={`/products/${prod.id}`} className="hover:underline">
+                            {prod.name}
+                          </Link>
                         </h3>
                         <p
                           id={`product-summary-${prod.id}`}

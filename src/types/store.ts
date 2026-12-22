@@ -9,6 +9,9 @@ export interface ProductItem {
   price: number;
   imageUrl: string;
   inStock: boolean;
+  galleryImages?: string[];
+  detailImages?: string[];
+  originUrl?: string;
 }
 
 export interface AboutStat {
